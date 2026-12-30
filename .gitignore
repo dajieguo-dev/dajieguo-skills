@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+*.p8
+*.p12
+*.key
+*.pem
+credentials.json
+.dajieguo/
